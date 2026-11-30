@@ -42,3 +42,6 @@ Tested in headless Chromium (start, stop, custom timer, forever, expiry, validat
 - Added Silo Verge developer credit to the popup footer.
 - No changes to session logic, styling or permissions.
 - Passed 41 automated Chromium tests on the donation-enabled 0.5.5 build and manual cross-platform verification.
+## Privacy Policy
+
+[View our Privacy Policy](PRIVACY.md)
