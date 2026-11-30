@@ -2,7 +2,7 @@
 
 **Last updated: November 30, 2026**
 
-This policy describes the data practices of the Yerba Mate – Stay Awake desktop browser extension, version 0.5.6. Developed and maintained by Silo Verge, Yerba Mate is designed to provide sleep prevention, timers and battery protection without collecting personal data for the developer.
+This policy currently covers Yerba Mate – Stay Awake for desktop Chromium browsers, version 0.5.7. Other platform editions are not released; their data practices will be documented before release. Developed and maintained by Silo Verge, Yerba Mate is designed to provide sleep prevention, timers and battery protection without collecting personal data for the developer.
 
 ## Information processed by the extension
 

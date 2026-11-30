@@ -1,51 +1,38 @@
 <p align="center">
-  <img src="yerba-mate-leaf.png" width="128" alt="Yerba Mate Logo">
+  <img src="assets/yerba-mate-leaf.png" width="128" alt="Yerba Mate Logo">
 </p>
 
-# Yerba Mate – Stay Awake v0.5.6
+# Yerba Mate – Stay Awake
 
-Developed and maintained by [Silo Verge](https://github.com/Silo-Verge).
+A free, open-source utility that keeps your screen or system awake on your terms. Developed and maintained by [Silo Verge](https://github.com/Silo-Verge).
 
-Public release for desktop Chromium browsers. Extract the ZIP, open chrome://extensions (or brave://extensions or edge://extensions), enable Developer mode, choose Load unpacked and select the yerba-mate folder.
+## Platforms
 
-Uses chrome.power and alarms for timed wake sessions. Starts inactive on fresh install. Existing sessions can resume on browser startup. Notifications can be disabled. Timer changes during an active session require Apply timer.
+| Edition | Status | Distribution |
+| --- | --- | --- |
+| Chromium (Chrome, Brave, Edge) | v0.5.7 release candidate; runtime verification pending | [Source and installation](platforms/chromium/README.md) |
+| Firefox | Planned | Not available |
+| Android | Planned | Not available |
+| Windows, macOS, Linux native apps | Under consideration | Not available |
+| iOS | Feasibility to be evaluated | Not available |
 
-Battery protection runs in an offscreen document for as long as a session is active, so it works with the popup closed. It restores normal sleep when the battery is at or below the chosen limit and not charging.
+## Chromium features
 
-License: MPL 2.0 (see LICENSE). Support development: [Buy me a mate 🧉](https://ko-fi.com/siloverge). Donations are optional.
+- Screen and system or system-only wake modes.
+- Preset, custom and scheduled timers, including unlimited sessions.
+- Editable countdown, background battery protection and optional notifications.
+- Forest Dark, Cream Light and system appearance; local preferences.
 
-## Changes in 0.5.1
-- Fixed: the power button now switches from moon to sun while awake.
-- Battery protection now monitors in the background instead of only while the popup is open.
-- Clearer error for an invalid wake mode.
-- Source reformatted; removed unused CSS and the placeholder donation line; Date/Time labels linked to their inputs.
+## Installation and releases
 
-Tested in headless Chromium (start, stop, custom timer, forever, expiry, validation, themes, battery stop). At that stage, physical Windows/macOS sleep behavior had not yet been tested.
+See the [Chromium guide](platforms/chromium/README.md) and [GitHub releases](https://github.com/Silo-Verge/yerba-mate/releases). Install only the platform package you need. Platform releases use independent versions and tags, beginning with `chromium-v0.5.7` when verified. The existing v0.5.6 release remains historical.
 
-## Changes in 0.5.2
-- Larger power button, uppercase subtitle, borderless settings gear and subtle battery status row.
-- Removed technical battery monitoring explanation from settings.
-- Donation link deferred until a destination is configured.
+## Project information
 
-## Changes in 0.5.3
-- Folded the appended "refined appearance" CSS into the main rules (no visual change).
-- Verified 0.5.2/0.5.3 in headless Chromium with the same suite as 0.5.1.
+- [Privacy policy](PRIVACY.md) (currently covers Chromium only)
+- [Changelog](CHANGELOG.md)
+- [Roadmap](ROADMAP.md)
+- [Mozilla Public License 2.0](LICENSE)
+- [Report an issue](https://github.com/Silo-Verge/yerba-mate/issues)
 
-## Changes in 0.5.4
-- Softer dropdown borders in both themes.
-- Right-aligned battery limit percentage and themed slider track.
-- Apply timer remains visible during active sessions.
-- Browser and physical power testing of this revision was pending at the time.
-
-## Changes in 0.5.5
-- Apply timer is visible in Sleep and Awake modes; it starts or updates a session using the selected wake mode and duration. Existing validation and battery protection are retained.
-
-## Changes in 0.5.6
-- Added an optional Ko-fi donation link in the popup footer.
-- Updated documentation and release version.
-- Added Silo Verge developer credit to the popup footer.
-- No changes to session logic, styling or permissions.
-- Passed 41 automated Chromium tests on the donation-enabled 0.5.5 build and manual cross-platform verification.
-## Privacy Policy
-
-[View our Privacy Policy](PRIVACY.md)
+No advertisements, tracking or account required in the Chromium edition. Optional donations support development: [Buy me a mate 🧉](https://ko-fi.com/siloverge).
