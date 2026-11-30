@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Yerba Mate</title
+  ><link rel="stylesheet" href="style.css" />
+  <main>
+    <header>
+      <svg viewBox="0 0 64 64" width="48" height="48" aria-hidden="true">
+        <path d="M12 24 Q7 56 32 58 Q57 56 52 24Z" fill="#91b99b" />
+        <ellipse cx="32" cy="24" rx="20" ry="6" fill="#42684e" />
+        <path
+          d="M34 27 L47 5 L55 5"
+          fill="none"
+          stroke="#e2e8d8"
+          stroke-width="4"
+          stroke-linecap="round"
+        />
+        <path d="M28 21 Q10 18 15 6 Q30 7 28 21" fill="#b7d3a1" />
+      </svg>
+      <div>
+        <h1>yerba mate</h1>
+        <small>STAY AWAKE</small>
+      </div>
+      <button
+        id="settings"
+        class="small"
+        aria-label="Settings"
+        title="Settings"
+      >
+        ⚙
+      </button>
+    </header>
+    <section>
+      <button id="power" aria-label="Toggle wake session" aria-pressed="false">
+        <svg
+          viewBox="0 0 48 48"
+          width="44"
+          height="44"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+        >
+          <g id="sun" hidden>
+            <circle cx="24" cy="24" r="10" />
+            <path
+              d="M24 3v6m0 30v6M3 24h6m30 0h6M9 9l4 4m22 22 4 4M9 39l4-4m22-22 4-4"
+            />
+          </g>
+          <path id="moon" d="M39 30A17 17 0 0 1 18 9a17 17 0 1 0 21 21Z" />
+        </svg>
+      </button>
+      <h2 id="status">Sleep</h2>
+      <button class="small" id="remaining" title="Edit remaining time"></button>
+      <p id="statusNote"></p>
+    </section>
+    <div id="controls">
+      <label for="mode">Wake mode</label
+      ><select id="mode">
+        <option value="display">Screen and system</option>
+        <option value="system">System only</option></select
+      ><label for="duration">Duration</label
+      ><select id="duration">
+        <option value="15">15 minutes</option>
+        <option value="30">30 minutes</option>
+        <option value="60" selected>1 hour</option>
+        <option value="120">2 hours</option>
+        <option value="240">4 hours</option>
+        <option value="480">8 hours</option>
+        <option value="720">12 hours</option>
+        <option value="1440">24 hours</option>
+        <option value="custom">Custom duration…</option>
+        <option value="until">Until…</option>
+        <option value="0">∞ Forever</option>
+      </select>
+      <div id="custom" hidden>
+        <div class="fields">
+          <label
+            >Days<input
+              id="days"
+              type="number"
+              min="0"
+              max="365"
+              value="0" /></label
+          ><label
+            >Hours<input
+              id="hours"
+              type="number"
+              min="0"
+              max="23"
+              value="1" /></label
+          ><label
+            >Minutes<input
+              id="minutes"
+              type="number"
+              min="0"
+              max="59"
+              value="0"
+          /></label>
+        </div>
+      </div>
+      <div id="until" hidden>
+        <label for="date">Date</label>
+        <div class="fields">
+          <button id="today">Today</button
+          ><button id="tomorrow">Tomorrow</button>
+        </div>
+        <input id="date" type="date" /><label for="time">Time</label
+        ><input id="time" type="time" />
+      </div>
+      <button class="small" id="apply">Apply timer</button>
+      <hr />
+      <button class="small" id="batteryNote" aria-label="Battery protection settings">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="6" width="18" height="12" rx="2"/><path d="M22 10v4M11 8l-3 5h5l-2 3"/></svg>
+        <span>Battery protection</span><span id="batteryStatus"></span><span aria-hidden="true">›</span>
+      </button>
+    </div>
+    <div id="settingsPanel" hidden>
+      <h2>Settings</h2>
+      <label for="theme">Appearance</label>
+      <select id="theme">
+        <option value="dark">Forest Dark</option>
+        <option value="light">Cream Light</option>
+        <option value="auto">Follow system</option>
+      </select>
+      <hr />
+      <h2>Battery protection</h2>
+      <label
+        ><input type="checkbox" id="battery" /> Enable battery protection</label
+      >
+      <div id="limit">
+        <label for="threshold">Battery limit <span id="percent"></span></label
+        ><input type="range" id="threshold" min="5" max="90" step="5" />
+        <p id="explanation"></p>
+      </div>
+      <hr />
+      <label><input type="checkbox" id="notifications" /> Notifications</label
+      ><label
+        ><input type="checkbox" id="remember" /> Remember last settings</label
+      ><button class="small" id="back">Back to Yerba Mate</button>
+    </div>
+    <p id="error" role="alert"></p>
+    <footer>
+      Open source ·
+      <a
+        href="https://www.mozilla.org/en-US/MPL/2.0/"
+        target="_blank"
+        rel="noopener"
+        >MPL 2.0</a
+      >
+      · <span id="version"></span> by <a href="https://github.com/Silo-Verge" target="_blank" rel="noopener noreferrer">Silo Verge</a>
+      <p><a href="https://ko-fi.com/siloverge" target="_blank" rel="noopener noreferrer">Buy me a mate 🧉</a></p>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</html>
