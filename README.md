@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="yerba-mate/icons/128.png" width="128" alt="Yerba Mate Logo">
+  <img src="yerba-mate-leaf.png" width="128" alt="Yerba Mate Logo">
 </p>
 
 # Yerba Mate – Stay Awake v0.5.6
