@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Yerba Mate \u2013 Stay Awake",
-  "version": "0.5.7",
+  "version": "0.5.9",
   "description": "Keep your screen or system awake with flexible timers.",
   "permissions": [
     "power",

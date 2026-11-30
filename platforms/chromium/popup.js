@@ -161,13 +161,14 @@ function displaySettings() {
         matchMedia("(prefers-color-scheme: light)").matches),
   );
   $("limit").hidden = !settings.battery;
-  paintBatteryLimit(settings.threshold);
+  const liveThreshold = $("threshold").value;
+  paintBatteryLimit(liveThreshold);
   $("explanation").textContent =
-    `Restores normal sleep at ${settings.threshold}% battery unless charging.`;
+    `Restores normal sleep at ${liveThreshold}% battery unless charging.`;
   $("batteryStatus").textContent =
     (settings.battery
       ? batt
-        ? `On · ${settings.threshold}%`
+        ? `On · ${liveThreshold}%`
         : "Unavailable"
       : "Off");
 }
@@ -188,9 +189,7 @@ for (const k of ["theme", "battery", "threshold", "notifications", "remember"])
     displaySettings();
     await check();
   };
-$("threshold").oninput = () => {
-  paintBatteryLimit($("threshold").value);
-};
+$("threshold").oninput = displaySettings;
 (async () => {
   const data = await chrome.storage.local.get([
     "settings",
