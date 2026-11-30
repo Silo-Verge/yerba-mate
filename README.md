@@ -1,6 +1,7 @@
 <p align="center">
   <img src="yerba-mate/icons/128.png" width="128" alt="Yerba Mate Logo">
 </p>
+
 # Yerba Mate – Stay Awake v0.5.6
 
 Developed and maintained by [Silo Verge](https://github.com/Silo-Verge).
